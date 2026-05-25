@@ -1,0 +1,53 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "assalamualaikum", "good morning", "is anyone there", "help"],
+      "responses": ["Hello! Welcome to the Pakistan Shoe Store. 😊"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "take care", "exit", "quit"],
+      "responses": ["Goodbye! Thanks for visiting 👋"]
+    },
+    {
+      "tag": "product_search",
+      "patterns": [
+        "show me nike shoes",
+        "list black shoes under 5000",
+        "find bata sandals",
+        "show sports shoes above 8000",
+        "do you have slippers",
+        "i want formal shoes",
+        "search for shoes"
+      ],
+      "responses": ["Sure! Here are the products I found:"]
+    },
+    {
+      "tag": "add_to_cart",
+      "patterns": [
+        "add to cart nike casual shoes",
+        "buy black sports shoes above 8000",
+        "purchase bata sandals under 2000",
+        "add this to my cart",
+        "i will take the red puma"
+      ],
+      "responses": ["Added to cart!"]
+    },
+    {
+      "tag": "view_cart",
+      "patterns": ["view cart", "show my cart", "checkout cart", "what is in my cart", "my items"],
+      "responses": ["Here is your cart:"]
+    },
+    {
+      "tag": "checkout",
+      "patterns": ["checkout", "buy now", "complete order", "place my order", "pay now"],
+      "responses": ["Processing checkout..."]
+    },
+    {
+      "tag": "order_tracking",
+      "patterns": ["track my order", "order status", "check shipment", "where is my parcel", "tracking number"],
+      "responses": ["Sure! Please provide your 6-digit tracking number to check the status."]
+    }
+  ]
+}
